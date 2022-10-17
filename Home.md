@@ -8,4 +8,4 @@ Welcome to the rodney-clicker wiki!
 ### Store Page
 <img width="302" alt="Screen Shot 2022-10-17 at 10 52 34 AM" src="https://user-images.githubusercontent.com/63275305/196210242-431acdba-92d4-47af-97be-68b7c860d6da.png">
 
-### Stats page 
+### Stats page in progress
